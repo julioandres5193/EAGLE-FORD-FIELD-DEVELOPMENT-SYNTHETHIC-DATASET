@@ -1,7 +1,93 @@
 # Eagle Ford Field Development Planning (FDP) Engineering Database
 
-**Version 1.0 | 11 study wells (W01–W11) | End of history: 2016-06-30 (synthetic calendar)**
+**Version 1.0** | **11 Study Wells (W01–W11)** | **Synthetic History End Date: June 30, 2016**
 
+## Overview
+
+This repository contains an engineered, structured, and integrated petroleum engineering dataset developed for **Eagle Ford Shale field development planning (FDP)** applications. It covers 11 study wells (W01–W11) and is designed to support reservoir characterization, production analysis, well performance evaluation, data analytics, and field development planning workflows.
+
+The dataset was developed by **Jules Andrei Florendo**, a Petroleum Engineering student at Batangas State University – The National Engineering University. It is based on the *Eagle Ford Shale, Dataset 1 (Wells 1–11)* from the SPE RTA Data Repository.
+
+The original source data were organized, processed, structured, and supplemented where necessary to create a more integrated dataset suitable for engineering workflows. Synthetic data, assumptions, transformations, and derived parameters are distinguished and documented where applicable.
+
+## Dataset Information
+
+| Attribute | Description |
+|---|---|
+| Dataset Title | Eagle Ford Field Development Planning (FDP) Engineering Database |
+| Version | 1.0 |
+| Release Year | 2026 |
+| Study Area | Eagle Ford Shale |
+| Number of Study Wells | 11 |
+| Well Identifiers | W01–W11 |
+| History End Date | June 30, 2016 (synthetic calendar) |
+| Discipline | Petroleum Engineering |
+| Primary Applications | Reservoir characterization, production analysis, reservoir engineering, data analytics, and field development planning |
+| Dataset Type | Engineered, processed, integrated, and synthetic dataset |
+| Original Data Source | SPE RTA Data Repository, Eagle Ford Shale, Dataset 1 |
+| Data Engineer / Author | Jules Andrei Florendo |
+| Institution | Batangas State University – The National Engineering University |
+
+## Data Provenance
+
+The dataset originates from **Dataset 1 of the SPE RTA Data Repository's Eagle Ford Shale data**, covering Wells 1–11.
+
+The source data serve as the foundation for this repository. Additional data engineering, restructuring, integration, derived calculations, and synthetic data generation may have been applied to support a broader field development planning workflow.
+
+The repository aims to preserve the distinction between:
+
+- **Original data** – information obtained from the source dataset.
+- **Processed data** – original data cleaned, transformed, standardized, or restructured.
+- **Derived data** – parameters or variables calculated from available data using engineering or analytical methods.
+- **Synthetic data** – generated data used to supplement unavailable information or support integrated engineering workflows.
+- **Assumptions** – explicitly defined values, conditions, or simplifications used where real data are unavailable or insufficient.
+
+Details regarding data modifications, assumptions, and synthetic data generation are documented within the relevant dataset files or supporting documentation, where applicable.
+
+## Intended Applications
+
+The database is intended for academic, analytical, and engineering applications, including:
+
+- Reservoir and production data analysis
+- Well performance evaluation
+- Reservoir characterization
+- Production forecasting and decline analysis
+- Field development planning
+- Engineering data integration and quality control
+- Python-based data analytics and visualization
+- Exploratory modeling and decision-support workflows
+
+The dataset is intended for educational, research, and analytical purposes. It should not be treated as a verified representation of actual field operating conditions or used directly for operational decisions.
+
+## Author
+
+**Jules Andrei Florendo**  
+Petroleum Engineering Student  
+Batangas State University – The National Engineering University
+
+Portfolio: [julesflorendo.netlify.app](https://julesflorendo.netlify.app)
+
+## Citation
+
+If you use, reference, or build upon this dataset, please cite this repository using APA 7th edition:
+
+Florendo, J. A. (2026). *Eagle Ford field development planning (FDP) engineering database* [Data set]. GitHub. https://github.com/julioandres5193/EAGLE-FORD-FIELD-DEVELOPMENT-SYNTHETHIC-DATASET
+
+**In-text citation:**
+
+- Parenthetical: (Florendo, 2026)
+- Narrative: Florendo (2026)
+
+## Source Acknowledgment
+
+The underlying source data are attributed to the **SPE RTA Data Repository**, specifically the Eagle Ford Shale Dataset 1, covering Wells 1–11. This repository represents an independently developed data engineering and synthetic dataset built upon that source.
+
+---
+
+*Developed for petroleum engineering, reservoir data integration, and field development planning applications.*
+
+**Release: 2026 | Version 1.0**
+  
 This database consolidates, cleans, standardizes, reconciles and further engineers the 11
 provided Eagle Ford well datasets into a complete, internally consistent, FDP-ready
 engineering database covering geology, petrophysics, reservoir engineering, wellbore
